@@ -12,13 +12,18 @@
 
 ## About
 
-Solutions Specialist (3PL/Logistics) | Automations, Reporting, and
-Full-stack projects (React, Node.js, Python). Now building apps with V0
-and Cursor.  
+Support Engineer (E-commerce & Logistics) | Technical support, APIs, SQL,
+Automations, and Full-stack projects (React, Node.js, Python). Currently
+building comoQuiero, a multi-restaurant delivery platform (Next.js, Supabase).  
 Buenos Aires (UTC-3) · Remote
 
-- 📚 Currently working at
-  [Shiphero](https://github.com/Shiphero)
+### Experience
+
+- **Head of Public API** — ShipHero · Aug 2026 – Dec 2026
+- **Solutions Specialist** — LVK Logistics · Jan 2025 – Jul 2026
+- **Technical Support Team Lead** — LVK Logistics · Sep 2022 – Jan 2025
+- **Technical Team Member (Tier 2)** — ShipHero · Jul 2021 – Sep 2022
+- **Customer Service Representative (Tier 1)** — ShipHero · Nov 2018 – Jul 2021
 
 <h3 align="left">Companies</h3>
 <p align="left">
@@ -53,9 +58,9 @@ Buenos Aires (UTC-3) · Remote
 - 🌱 Transitioning into software engineering. Resume below (PDF).
 
     <!-- CV -->
-    <a href="assets/Luis-Perrone-Resume.pdf" target="_blank" rel="noreferrer">
+    <a href="assets/Luis_Perrone_Resume_2027.pdf" target="_blank" rel="noreferrer">
     <img
-      src="assets/Resume.png"
+      src="assets/Luis_Perrone_Resume_2027.png"
       width="600"
       alt="Resume preview"
     >
@@ -178,6 +183,30 @@ Buenos Aires (UTC-3) · Remote
       height="40"
     />
   </a>
+  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
+    <img
+      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg"
+      alt="nextjs"
+      width="40"
+      height="40"
+    />
+  </a>
+  <a href="https://supabase.com/" target="_blank" rel="noreferrer">
+    <img
+      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg"
+      alt="supabase"
+      width="40"
+      height="40"
+    />
+  </a>
+  <a href="https://isocpp.org/" target="_blank" rel="noreferrer">
+    <img
+      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg"
+      alt="cplusplus"
+      width="40"
+      height="40"
+    />
+  </a>
 </p>
 <br></br>
 
@@ -224,4 +253,4 @@ Buenos Aires (UTC-3) · Remote
 
 [Luis Perrone](https://github.com/LuisPerroneDev)
 
-Last updated: 2025-12-15
+Last updated: 2026-12-12
