@@ -236,7 +236,7 @@ Buenos Aires (UTC-3) · Remote
     <td align="center">
       <img
         height="180"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisPerroneDev&layout=compact&theme=gotham&langs_count=8"
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisPerroneDev&layout=compact&theme=gotham&langs_count=8&v2"
         alt="Top languages used by LuisPerroneDev"
       />
     </td>
